@@ -140,4 +140,5 @@ export const projects: {
   },
   "hypixel-pack-website": {},
   "repo-lib-rs": {},
+  "hide-and-seek": {}
 };
