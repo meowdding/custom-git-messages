@@ -141,8 +141,7 @@ export const projects: {
   "hypixel-pack-website": {},
   "repo-lib-rs": {},
   "hide-and-seek": {},
-  "meowdding-chroma": {
-    color: 0xa13a2f,
-    abbreviations: "chroma"
+  chroma: {
+    color: 0xa13a2f
   }
 };
